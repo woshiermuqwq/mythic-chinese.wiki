@@ -1,1 +1,1 @@
-Welcome to the mythic-chinese wiki!
+Welcome to the mythic-chinese wiki2!
